@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="到期日期：2036-12-30 14:23" group-title="到期日期",到期日期：2036-12-30 14:23
+http://127.0.0.1/placeholder-status
+#EXTINF:-1 tvg-name="订阅已过期" tvg-logo="https://tb.zbds.top/logo/订阅已过期.png" group-title="📅已过期",订阅已过期
+http://101.132.122.65:18080/e/a38c77af/live/expired/index.m3u8
